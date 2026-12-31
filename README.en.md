@@ -1,4 +1,4 @@
-# A Beginner's Local LLM Deployment Journey: Running Strata + Qwen4-35B-A3B on an AMD RX 9070 XT (16 GB VRAM) NAS
+# A Beginner's Local LLM Deployment Journey: Strata + Qwen4-35B-A3B on a 16 GB-VRAM NAS
 
 [中文](README.md) | **English**
 

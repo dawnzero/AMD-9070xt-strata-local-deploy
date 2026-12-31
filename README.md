@@ -1,4 +1,4 @@
-# 小白的本地部署之路：AMD RX 9070 XT + 16 GB 显存 NAS 跑 Strata + Qwen4-35B-A3B 实战记录
+# 小白的本地部署之路：16 GB 显存 NAS 上的 Strata + Qwen4-35B-A3B 实战记录
 
 **中文** | [English](README.en.md)
 
