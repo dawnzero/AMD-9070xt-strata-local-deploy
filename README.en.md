@@ -3,7 +3,7 @@
 [中文](README.md) | **English**
 
 > Recorded on the night of 2026-12-31, checked on the actual NAS box.
-> These are personal study and deployment notes, sanitized: **all LAN IPs, Tailscale addresses, hostnames, usernames, UID path segments, API keys, proxy node and subscription details have been removed or replaced with placeholders**. Model weights and scripts are not included in this repository.
+> These are personal study and deployment notes. Model weights and scripts are not included in this repository.
 > Disclaimer: quantized / community fine-tuned models mentioned here are recorded for personal research and study only. This is not an endorsement of bypassing any safety mechanism; follow model licenses and local laws when deploying and using them.
 
 ---
